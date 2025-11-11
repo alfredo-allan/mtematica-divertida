@@ -1,0 +1,133 @@
+/* Paleta de Cores Chamativas */
+:root {
+  --primary-color: #4a4eff; /* Azul vibrante */
+  --secondary-color: #ff85a2; /* Rosa */
+  --info-color: #ffc400; /* Amarelo ouro */
+  --success-color: #198754;
+  --danger-color: #dc3545;
+}
+
+body {
+  background-color: #f7f9fd; /* Fundo suave */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Inter", sans-serif;
+}
+
+header {
+  background-color: var(--primary-color) !important;
+}
+
+h1,
+h2 {
+  font-weight: 700;
+}
+
+/* Estilo para a Tabela de Explicação */
+.explanation-table th {
+  background-color: #343a40;
+  color: white;
+}
+
+.explanation-table td {
+  font-size: 1.1em;
+}
+
+/* Estilo para a Tabela de Prática */
+.practice-table thead {
+  background-color: var(--secondary-color) !important;
+  color: white;
+}
+
+.form-control-answer,
+.free-input {
+  border-radius: 0.5rem;
+  border: 2px solid #ccc;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  font-weight: bold;
+  text-align: center;
+}
+
+.form-control-answer:focus,
+.free-input:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 0.25rem rgba(74, 78, 255, 0.25);
+}
+
+/* Estilos de feedback (Feedback sutil) */
+.feedback-container {
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  font-weight: bold;
+  min-width: 120px;
+  text-align: center;
+}
+
+.feedback-correct {
+  background-color: #d1e7dd; /* Verde claro */
+  color: var(--success-color);
+}
+
+.feedback-incorrect {
+  background-color: #f8d7da; /* Vermelho claro */
+  color: var(--danger-color);
+}
+
+.feedback-empty {
+  background-color: #e9ecef; /* Cinza suave */
+  color: #6c757d;
+}
+
+/* Estilo para a Caixa Livre */
+.free-box-section {
+  background: linear-gradient(135deg, #e0f7fa 0%, #ffffff 100%);
+  border: 1px solid #c8e6c9;
+}
+
+/* Estilo dos Botões de Operação (Cards) */
+.btn-op {
+  background-color: #ffffff;
+  border: 2px solid var(--primary-color);
+  color: var(--primary-color);
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-op:hover {
+  background-color: var(--primary-color);
+  color: white;
+  transform: scale(1.05);
+}
+
+.btn-op.active {
+  background-color: var(--primary-color);
+  color: white;
+  border-color: var(--secondary-color);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsividade para inputs */
+@media (max-width: 576px) {
+  .free-input {
+    font-size: 0.9em;
+  }
+  .btn-op {
+    width: 50px;
+    height: 50px;
+    font-size: 1.2rem !important;
+  }
+}
+
+/* Estilo Adicional para o Modal Dedicatório */
+.dedication-modal {
+  border: 5px solid var(--primary-color); /* Borda rosa chamativa */
+  border-radius: 1rem;
+  box-shadow: 0 0 20px rgba(74, 78, 255, 0.4);
+}
+
+.dedication-modal .modal-header {
+  background-color: var(--primary-color) !important;
+}
